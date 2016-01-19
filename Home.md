@@ -4,7 +4,7 @@
   <title>Підсилювач в комп'ютері</title>
  </head>
  <body text="#00d840" bgcolor="#181818">
-  <center><h1><img id="Shapka" src="img/amp001.jpg" width="960" title="Підсилювач у комп'ютері." /></h1></center>
+  <center><h1><img id="Shapka" src="![amp001](https://cloud.githubusercontent.com/assets/12874234/12425862/72641106-bedf-11e5-8969-cbd250c0d7c2.jpg)" width="960" title="Підсилювач у комп'ютері." /></h1></center>
   <br>
   <p align="justify">
   <font size="+2" >&nbsp;&nbsp;&nbsp;
